@@ -1,0 +1,6 @@
+[submodule "Data-Structures"]
+	path = Data-Structures
+	url = https://github.com/Kishor-bharti/Data-Structures
+[submodule "Algorithms"]
+	path = Algorithms
+	url = https://github.com/Kishor-bharti/Algorithms.git
