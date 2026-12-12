@@ -6,4 +6,4 @@
 	url = https://github.com/Kishor-bharti/Algorithms.git
 [submodule "Leetcode"]
 	path = Leetcode
-	url = git@github-personal:Kishor-bharti/Leetcode.git
+	url = git@github.com:Kishor-bharti/Leetcode.git
